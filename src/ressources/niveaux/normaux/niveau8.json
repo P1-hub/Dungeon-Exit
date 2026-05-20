@@ -1,0 +1,24 @@
+{
+ "numero": 8,
+ "nbEtages": 1,
+ "etages": [
+  {
+   "index": 0,
+   "taille_plateau": 12,
+   "objectifs": {
+    "PORTE": {"x": "L", "y": 8},
+    "CLE": {"x": "A", "y": 5},
+    "COFFRE": {"x": "F", "y": 12},
+    "MONSTRE": {"x": "C", "y": 8},
+    "SORTIE": {"x": "E", "y": 3}
+   },
+   "fosses": [
+    {"x": "B", "y": 6},
+    {"x": "C", "y": 6},
+    {"x": "K", "y": 7},
+    {"x": "K", "y": 8},
+    {"x": "K", "y": 9}
+   ]
+  }
+ ]
+}

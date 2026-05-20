@@ -1,0 +1,25 @@
+{
+  "numero": 7,
+  "nbEtages": 2,
+  "etages": [
+    {
+      "index": 0,
+      "taille_plateau": 12,
+      "objectifs": {
+        "PORTE": {"x": "G", "y": 3},
+        "CLE": {"x": "G", "y": 9},
+        "ESCALIER": {"x": "J", "y": 4},
+        "SORTIE": {"x": "C", "y": 7}
+      }
+    },
+    {
+      "index": 1,
+      "taille_plateau": 12,
+      "objectifs": {
+        "COFFRE": {"x": "F", "y": 3},
+        "MONSTRE": {"x": "K", "y": 10},
+        "ESCALIER": {"x": "I", "y": 7}
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "numero": 1,
+    "nbEtages": 1,
+    "etages": [
+      {
+        "index": 0,
+        "taille_plateau": 12,
+        "objectifs": {
+          "PORTE": {"x": "B", "y": 2},
+          "CLE": {"x": "D", "y": 5},
+          "COFFRE": {"x": "D", "y": 10},
+          "MONSTRE": {"x": "J", "y": 8},
+          "SORTIE": {"x": "K", "y": 1}
+        }
+      }
+    ]
+  }
+  

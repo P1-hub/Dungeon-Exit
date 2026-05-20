@@ -1,0 +1,37 @@
+Dans Dungeon Exit, le but est de former un chemin avec ses tuiles en reliant dans l'ordre les points de passage.
+En solo, résolvez tous les niveaux un à un, progressivement.
+À 2 joueurs, soyez le plus rapide à trouver un chemin pour remporter la partie.
+Placez et connectez les tuiles uniquement à leurs extrémités par un et un seul côté d'une case pour former un chemin.
+Les tuiles peuvent se toucher par un ou des coins mais cela ne forme pas un chemin.
+N'hésitez pas à déconstruire votre chemin, c'est à-dire retirer une ou des tuiles déjà placées sur le plateau, afin d'optimiser votre chemin.
+
+Le chemin doit strictement relier dans l'ordre les points de passage.
+Il faut relier la Porte à la Clé, puis la Clé au Coffre, le Coffre au Monstre et enfin le Monstre à la Sortie.
+Pour valider la Clé, le Coffre ou le Monstre vous devez toucher un et un seul côté de la case correspondante,
+puis repartir d'un et un seul autre côté sans que votre chemin ne se touche à aucun autre endroit.
+
+Lorsque le niveau précise le nombre exact de tuiles à utiliser, il est impératif de trouver
+le chemin avec précision: ni une tuile en plus, ni une en moins. Dans certains cas, il sera
+nécessaire d'optimiser son chemin pour réussir en utilisant le moins de tuiles possible,
+tandis que parfois il faudra même allonger son chemin.
+Un Pont permet exceptionnellement de
+traverser un chemin dans la limite d'une
+case. Pour se faire, le chemin doit toucher
+un côté d'un chemin et repartir en traversant
+sans entrer en contact avec d'autres tuiles.
+Ensuite, le Pont est placé au-dessus de la
+case à traverser. Certains niveaux exigent
+l'utilisation d'1 ou de 2 Ponts.
+
+Un Fossé interdit le passage du chemin,
+le rendant impossible à traverser, même un
+Pont. Cependant, le chemin peut longer les
+côtés d'un ou des Fossés.
+
+Exemple de partie :
+
+Mode Duel :
+
+Le mode Duel est un mode de jeu à deux joueurs, où chacun dispose de son propre plateau mais joue sur le même niveau. Les joueurs jouent à tour de rôle, en plaçant ou en retirant des pièces (retirer une pièce compte comme un tour).
+
+Lorsque l’un des deux joueurs termine le niveau, l’autre peut continuer jusqu'à compléter également le sien. À la fin, le vainqueur est celui qui a terminé le niveau le plus rapidement et en utilisant le moins d’aides.
